@@ -15,8 +15,8 @@ With [DOSBox Staging](https://www.dosbox-staging.org): `dosbox SDCOPY.EXE`. Moun
 
 ## Read more
 
-[SDCopy](https://kronuz.github.io/projects/early-work/sdcopy/) on my blog.
+[SDCopy](https://kronuz.com/projects/early-work/sdcopy/) on my blog.
 
-Part of my [early work](https://kronuz.github.io/projects/early-work/), the projects from my first website, recovered from an old backup.
+Part of my [early work](https://kronuz.com/projects/early-work/), the projects from my first website, recovered from an old backup.
 
 Released under the MIT license, see `LICENSE`.
