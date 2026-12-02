@@ -360,10 +360,10 @@ char *TraduceError(int status)
 	case 0x00: strcpy(error, "Operaci¢n completada.                     "); break;
 	case 0x01: strcpy(error, "Comando desconocido.                      "); break;
 	case 0x02: strcpy(error, "Marca de direcci¢n no encontrada.         "); break;
-        case 0x03: strcpy(error, "Se intont¢ escribir en un disco protegido."); break;
+        case 0x03: strcpy(error, "Se intent¢ escribir en un disco protegido."); break;
 	case 0x04: strcpy(error, "Sector no encontrado.                     "); break;
-	case 0x05: strcpy(error, "Fallo el reset (disco duro).              "); break;
-	case 0x06: strcpy(error, "El dico cambi¢ desde la £ltima operacion. "); break;
+	case 0x05: strcpy(error, "Fall¢ el reset (disco duro).              "); break;
+	case 0x06: strcpy(error, "El disco cambi¢ desde la £ltima operaci¢n."); break;
 	case 0x07: strcpy(error, "Fall¢ actividad param‚trica del drive.    "); break;
 	case 0x08: strcpy(error, "Sobreflujo de DMA.                        "); break;
 	case 0x09: strcpy(error, "El DMA sobrepas¢ los 64K bytes. 	    "); break;
